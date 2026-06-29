@@ -1,0 +1,5 @@
+com\mycompany\vehiculos\Vehiculos.class
+com\mycompany\vehiculos\automovil.class
+com\mycompany\vehiculos\camioncarga.class
+com\mycompany\vehiculos\motocicleta.class
+com\mycompany\vehiculos\vehiculo.class
